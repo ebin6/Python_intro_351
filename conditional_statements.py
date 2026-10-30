@@ -7,6 +7,7 @@ else:
     
 '''
 '''
+# To find person is eligible to vote
 age=int(input("Enter your age : "))
 if age>0:
     if age >=18:
@@ -18,6 +19,8 @@ else:
 
 '''    
 '''
+# Program to print stdent grade as per user input
+
 mark=int(input("Enter your mark : "))
 
 if mark>=95:
